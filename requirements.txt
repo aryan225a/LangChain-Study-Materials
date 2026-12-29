@@ -1,0 +1,46 @@
+# LangChain Core
+langchain==1.4.9
+langchain-classic==1.0.8
+langchain-core==1.7.6
+langchain-community==0.4.2
+
+# Document Loaders/ Website Crawlers
+pypdf
+beautifulsoup4
+langchain-firecrawl
+playwright
+
+# Text Splitters
+langchain-textsplitter==1.0.5
+
+# OpenAI
+langchain-openai==1.7.4
+openai
+
+# Anthropic
+langchain-anthropic==1.7.10
+
+# Google Gemini
+langchain-google-genai==4.4.3
+
+# AWS Bedrock
+langchain-aws==1.9.2
+boto3
+
+# Hugging Face
+langchain-huggingface==1.2.3
+transformers
+huggingface-hub
+
+# OpenRouter
+langchain-openrouter==0.2.9
+
+# Environment Variables
+python-dotenv
+
+# Machine Learning Utilities
+numpy
+scikit-learn
+
+# UI
+streamlit
