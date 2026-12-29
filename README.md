@@ -1,5 +1,7 @@
 # LangChain Study Materials
 
+![Work in Progress](https://img.shields.io/badge/Status-Work%20in%20Progress-green?style=for-the-badge)
+
 **Exploring LangChain through code, implementations, and experimentation.**
 
 A growing collection of Python implementations, code examples, and experiments covering the **LangChain framework and its ecosystem**.
@@ -125,8 +127,6 @@ Only configure the credentials needed for the examples you intend to run. Some i
 ## Repository Status
 
 **Ongoing — Work in Progress**
-
-<badge color="success">Ongoing – Work in Progress</badge>
 
 This repository is an evolving collection of learning materials. The current implementations cover various fundamental and intermediate LangChain concepts, but the exploration of the framework is still ongoing.
 
