@@ -4,7 +4,7 @@
 
 A growing collection of Python implementations, code examples, and experiments covering the **LangChain framework and its ecosystem**.
 
-This repository documents my learning journey through LangChain, exploring its core abstractions, different LLM integrations, and tools used in building LLM-powered applications. The focus is on understanding individual components through practical implementations and experimenting with how they work together.
+This repository documents my learning journey through LangChain, exploring its core abstractions, different LLM integrations, and tools used in building LLM-powered applications. The focus is on understanding individual components through practical implementations and experimenting with how they work together, with new concepts, implementations, and experiments being added progressively.
 
 ## What's Inside?
 
@@ -125,6 +125,8 @@ Only configure the credentials needed for the examples you intend to run. Some i
 ## Repository Status
 
 **Ongoing — Work in Progress**
+
+<badge color="success">Ongoing – Work in Progress</badge>
 
 This repository is an evolving collection of learning materials. The current implementations cover various fundamental and intermediate LangChain concepts, but the exploration of the framework is still ongoing.
 
