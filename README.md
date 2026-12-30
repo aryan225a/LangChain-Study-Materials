@@ -71,6 +71,18 @@ LangChain-Study-Materials/
 └── README.md
 ```
 
+### Learning Resources
+
+This repository is built through continuous learning, research, and hands-on experimentation using various learning resources, including official documentation, technical blogs, tutorials, and educational videos.
+
+Some of the primary resources I have referred to include:
+
+- [Official LangChain Documentation](https://python.langchain.com/docs/)
+- [CampusX YouTube Channel](https://www.youtube.com/@campusx-official) — Videos and playlists
+
+Additional resources will be acknowledged here as the repository evolves.
+
+
 ## Getting Started
 
 ### Prerequisites
