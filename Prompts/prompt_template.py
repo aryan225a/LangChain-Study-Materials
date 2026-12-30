@@ -15,3 +15,5 @@ prompt = template.format_prompt(name='John')
 result = model.invoke(prompt)
 
 print(result.content)
+
+# PromptTemplate is a class that allows you to create prompts with placeholders that can be filled in with specific values.

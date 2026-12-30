@@ -16,3 +16,8 @@ print(chat_history)
 prompt = chat_template.invoke({'chat_history':chat_history, 'query':'Where is my refund'})
 
 print(prompt)
+
+# MessagePlaceholder is a placeholder for a list of messages in a chat prompt. 
+# It allows you to dynamically insert the chat history into the prompt when invoking it. 
+# In this example, we read the chat history from a file and pass it to the prompt along with a new query. 
+# The resulting prompt will include the system message, the chat history, and the human query.

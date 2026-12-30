@@ -19,3 +19,8 @@ validate_template=True
 )
 
 template.save('template.json')
+
+# PromptTemplate is a class that allows you to create prompts with placeholders that can be filled in with specific values.
+# Here, we define a prompt template for summarizing research papers with specific requirements. 
+# The template includes placeholders for the paper title, explanation style, and explanation length. 
+# When invoking the template, these placeholders can be filled with actual values to generate a customized prompt.
