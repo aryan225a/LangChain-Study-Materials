@@ -30,3 +30,7 @@ chain = RunnableSequence(prompt1, model, parser, prompt2, model, parser)
 
 result = chain.invoke({"topic": "robots"})
 print(result)
+
+
+# RunnableSequence is a class that allows you to create a sequence of runnable chains.
+# It takes a list of runnables and when invoked, it will execute each runnable in the order they were provided, passing the output of one runnable as the input to the next.

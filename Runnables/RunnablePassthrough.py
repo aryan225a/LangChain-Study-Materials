@@ -34,3 +34,7 @@ result = result.invoke({"topic": "robots"})
 print(result)
 # print(result['joke'])
 # print(result['explanation'])
+
+
+# RunnablePassthrough is a class that allows you to create a runnable that simply passes the input through to the output without any modification.
+# It can be useful in cases where you want to include a runnable in a chain but don't want to modify the input in any way.

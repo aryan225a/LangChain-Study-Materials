@@ -33,3 +33,8 @@ result = final_chain.invoke({'topic':'AI'})
 final_result = """{} \n word count - {}""".format(result['joke'], result['word_count'])
 
 print(final_result)
+
+
+# RunnableLambda is a class that allows you to create a runnable that executes a given function (a callable) on the input.
+# It takes a callable as an argument and when invoked, it will execute that callable with the input provided to it. 
+# The output of the RunnableLambda will be the output of the callable.

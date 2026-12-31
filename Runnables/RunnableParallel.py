@@ -32,3 +32,8 @@ parallel_chain = RunnableParallel({
 result = parallel_chain.invoke({"topic": "AI in healthcare"})
 print(result['tweet'])
 print(result['linkedin'])
+
+
+# RunnableParallel is a class that allows you to run multiple runnable chains in parallel.
+# It takes a dictionary where the keys are the names of the outputs and the values are the runnable chains to execute.
+# The output of the RunnableParallel will be a dictionary where the keys are the same as the input dictionary and the values are the outputs of the corresponding runnable chains.
